@@ -1,0 +1,73 @@
+#mi
+river|4132|Length of the Nile
+river|4000|Length of the Amazon (about)
+river|3917|Length of the Yangtze
+river|2340|Length of the Mississippi
+river|2341|Length of the Missouri
+river|1450|Length of the Colorado River
+river|1770|Length of the Danube
+river|766|Length of the Rhine
+river|215|Length of the Thames
+river|1243|Length of the Ganges... no
+river|2194|Length of the Volga
+river|1900|Length of the Rio Grande (about)
+river|2700|Length of the Mekong (about)
+river|1500|Length of the Columbia River... no
+river|629|Length of the Seine... no
+river|2900|Length of the Congo River (about)
+river|315|Length of the Hudson River
+river|981|Length of the Ohio River
+travel|26.2|Length of a marathon
+travel|13.1|Length of a half marathon
+travel|20.7|Width of the Strait of Dover
+travel|8.1|Width of the Strait of Gibraltar at its narrowest
+travel|31.4|Length of the Channel Tunnel
+travel|35.5|Length of the Gotthard Base Tunnel
+travel|33.5|Length of Japan's Seikan Tunnel
+travel|50|Length of the Panama Canal (about)
+travel|120|Length of the Suez Canal (about)
+travel|5772|Length of the Trans-Siberian Railway
+travel|2448|Length of the original Route 66
+travel|3020|Length of Interstate 90, the longest US interstate
+travel|2190|Length of the Appalachian Trail (about)
+travel|2650|Length of the Pacific Crest Trail
+travel|13171|Length of the Great Wall of China, all branches (about)
+travel|500|Distance of the Indianapolis 500
+travel|2074|Total distance of the 2025 Tour de France (about)
+travel|1000|Length of the Iditarod Trail Sled Dog Race (about)
+travel|2800|Driving distance from New York to Los Angeles (about)
+travel|3459|Flight distance from New York to London (about)
+travel|9537|Distance of the world's longest nonstop flight, Singapore to New York (about)
+travel|1430|Length of the Great Barrier Reef (about)
+travel|4300|Length of the Andes (about)
+travel|1500|Length of the Rocky Mountains... no
+travel|1500|Length of the Himalayas (about)
+travel|277|Length of the Grand Canyon
+travel|6835|Length of Chile's coastline... no
+space|7918|Diameter of Earth
+space|2159|Diameter of the Moon
+space|4212|Diameter of Mars
+space|3032|Diameter of Mercury
+space|7521|Diameter of Venus
+space|86881|Diameter of Jupiter
+space|72367|Diameter of Saturn
+space|31518|Diameter of Uranus
+space|30599|Diameter of Neptune
+space|1477|Diameter of Pluto
+space|864938|Diameter of the Sun (about)
+space|24901|Distance around Earth's equator
+space|3959|Radius of the Earth
+space|238855|Average distance from Earth to the Moon
+space|22236|Altitude of a geostationary satellite
+space|250|Altitude of the International Space Station (about)
+space|62|Altitude of the Kármán line, where space begins
+space|17500|Speed of the International Space Station... no
+space|340|Altitude of the Hubble Space Telescope (about)
+space|1800|Depth to the Earth's outer core (about)
+space|3959|Distance from Earth's surface to its center (about)... no
+space|186282|Distance light travels in one second
+space|5.88e12|Distance light travels in a year (about)... no
+space|2700|Diameter of Jupiter's moon Ganymede... no
+space|3273|Diameter of Jupiter's moon Ganymede
+space|3200|Diameter of Saturn's moon Titan
+space|1940|Width of the Moon's largest... no

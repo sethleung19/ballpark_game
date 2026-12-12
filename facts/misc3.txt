@@ -1,0 +1,300 @@
+#usd
+art|450300000|Auction price of Leonardo's Salvator Mundi (2017)
+art|195000000|Auction price of Warhol's Shot Sage Blue Marilyn (2022)
+art|179400000|Auction price of Picasso's Les Femmes d'Alger (2015)
+art|110500000|Auction price of Basquiat's Untitled skull painting (2017)
+art|91100000|Auction price of Jeff Koons's Rabbit sculpture (2019)
+art|119900000|Auction price of Munch's The Scream pastel (2012)
+art|15000000|Price the US paid for the Louisiana Purchase
+art|7200000|Price the US paid Russia for Alaska
+art|24|Price Manhattan was said to be bought for, in 1626 dollars... no
+art|4600000|Price of the most expensive baseball card, a 1952 Mantle... no
+art|12600000|Price of the most expensive sports card, a 1952 Mickey Mantle (2022)
+art|3120000|Price of the most expensive comic book, Superman #1 (2024)... no
+art|6000000|Price of the most expensive comic, Action Comics #1 (2024, about)
+art|2300000|Price of the most expensive pair of sneakers... no
+art|28000000|Price paid for a ride on Blue Origin's first crewed flight
+art|44000000000|Price Elon Musk paid for Twitter
+art|26200000000|Price Microsoft paid for LinkedIn
+art|1000000000|Price Facebook paid for Instagram
+art|19000000000|Price Facebook paid for WhatsApp
+art|7400000000|Price Disney paid for Lucasfilm... no
+art|4050000000|Price Disney paid for Lucasfilm
+art|4000000000|Price Disney paid for Marvel
+art|1650000000|Price Google paid for YouTube
+art|69000000000|Price Microsoft paid for Activision Blizzard
+art|7000000|Super Bowl LVIII 30-second ad price (about)
+art|42000|Price of a 30-second ad at the first Super Bowl... no
+art|2400000000|Box office of Titanic... no
+prize|1000000|Top prize on Who Wants to Be a Millionaire (US)
+prize|50000000|Typical prize pool... no
+prize|2040000000|Largest US lottery jackpot (Powerball, 2022)
+prize|1000000|Prize for each Millennium Prize Problem
+prize|11000000|Nobel Prize amount in Swedish kronor, 2024... no
+prize|5000000|Prize for winning the US Open tennis singles (2025)
+prize|4200000|Prize for winning the Masters golf tournament (2025)
+prize|500000|Prize for winning the Nathan's hot dog contest... no
+prize|10000|Prize for winning Nathan's hot dog contest
+prize|1000|Prize... no
+price|1.69|Price of a Costco hot dog and soda combo... no
+price|1.50|Price of a Costco hot dog and soda combo
+price|0.78|Price of a US Forever stamp (2025)
+price|0.05|Cost to make... no
+price|3.69|Cost to make a US penny, in cents... no
+price|20|Face value of the most common US bill in ATMs
+price|100|Highest US bill printed today
+price|100000|Highest-value US bill ever printed
+price|10000|Highest US bill ever issued to the public
+price|5|Price of a movie ticket in 1995 (about)... no
+#cal
+food|105|Calories in a medium banana (about)
+food|95|Calories in a medium apple (about)
+food|72|Calories in a large egg (about)
+food|590|Calories in a McDonald's Big Mac
+food|320|Calories in medium McDonald's fries... no
+food|140|Calories in a 12-ounce can of Coca-Cola
+food|0|Calories in a can of Diet Coke
+food|190|Calories in two tablespoons of peanut butter (about)
+food|100|Calories in a tablespoon of butter (about)
+food|120|Calories in a tablespoon of olive oil (about)
+food|250|Calories in a Snickers bar (about)
+food|285|Calories in a slice of large pepperoni pizza (about)
+food|31|Calories in a cup of popcorn, air-popped... no
+food|5|Calories in a cup of black coffee (about)
+food|150|Calories in a 12-ounce regular beer (about)
+food|120|Calories in a 5-ounce glass of wine (about)
+food|200|Calories in a cup of cooked white rice (about)
+food|80|Calories in a slice of bread (about)
+food|50|Calories in a cup of strawberries (about)
+food|160|Calories in an avocado half... no
+food|240|Calories in an avocado (about)
+food|10|Calories in a stalk of celery (about)
+food|550|Calories in a Chipotle burrito... no
+food|1000|Calories in a Chipotle chicken burrito (about)
+food|2000|Daily calories on US nutrition labels
+food|2500|Daily calories recommended for an active adult man (about)
+food|12000|Calories Michael Phelps reportedly ate a day while training
+food|3500|Calories in a pound of body fat (rule of thumb)
+food|100|Calories burned walking a mile (about)
+food|2600|Calories burned running a marathon (about)
+food|7000|Calories in a typical Thanksgiving dinner... no
+food|3000|Calories in a typical Thanksgiving dinner (about)
+#sqmi
+geo|665384|Area of Alaska
+geo|268596|Area of Texas
+geo|163695|Area of California
+geo|147040|Area of Montana
+geo|121590|Area of New Mexico
+geo|71362|Area of Missouri... no
+geo|65758|Area of Florida
+geo|54555|Area of New York State
+geo|10931|Area of Hawaii
+geo|1545|Area of Rhode Island
+geo|2489|Area of Delaware
+geo|68|Area of Washington, D.C.
+geo|302|Land area of New York City
+geo|469|Land area of Los Angeles
+geo|23|Land area of Manhattan
+geo|0.17|Area of Vatican City
+geo|0.78|Area of Monaco
+geo|24|Area of San Marino
+geo|62|Area of Liechtenstein
+geo|6601670|Area of Russia
+geo|3855103|Area of Canada
+geo|3796742|Area of the United States
+geo|3705407|Area of China
+geo|3287956|Area of Brazil
+geo|2969907|Area of Australia
+geo|1269219|Area of India
+geo|836330|Area of Greenland
+geo|303381|Area of New Guinea
+geo|287000|Area of Borneo
+geo|226917|Area of Madagascar
+geo|94058|Area of the United Kingdom
+geo|80823|Area of Great Britain (the island)
+geo|145937|Area of Japan
+geo|210026|Area of mainland France
+geo|137988|Area of Germany
+geo|116350|Area of Italy
+geo|32556|Area of Ireland (the island)
+geo|39769|Area of Iceland
+geo|103500|Area of New Zealand
+geo|5400000|Area of Antarctica (about)
+geo|3600000|Area of the Sahara (about)
+geo|31700|Area of Lake Superior
+geo|22404|Area of Lake Michigan
+geo|26600|Area of Lake Victoria
+geo|143000|Area of the Caspian Sea (about)
+geo|12100|Area of Lake Baikal (about)
+geo|1900|Area of the Great Salt Lake (about)... no
+geo|63800000|Area of the Pacific Ocean (about)
+geo|41100000|Area of the Atlantic Ocean (about)
+geo|1100000|Area of the Great Pacific Garbage Patch... no
+geo|1940|Area of Yellowstone... no
+geo|3472|Area of Yellowstone National Park
+geo|1902|Area of the Grand Canyon National Park
+geo|1.3|Area of Central Park... no
+geo|1200|Area of Yosemite National Park (about)
+geo|133000|Area of the Great Barrier Reef (about)
+geo|2100000|Area of the Amazon rainforest (about)
+#ppl
+census|39538223|Population of California (2020 census)
+census|29145505|Population of Texas (2020 census)
+census|21538187|Population of Florida (2020 census)
+census|20201249|Population of New York State (2020 census)
+census|13002700|Population of Pennsylvania (2020 census)
+census|12812508|Population of Illinois (2020 census)
+census|11799448|Population of Ohio (2020 census)
+census|576851|Population of Wyoming (2020 census)
+census|643077|Population of Vermont (2020 census)
+census|733391|Population of Alaska (2020 census)
+census|779094|Population of North Dakota (2020 census)
+census|689545|Population of Washington, D.C. (2020 census)
+census|886667|Population of South Dakota (2020 census)
+census|989948|Population of Delaware (2020 census)
+census|1097379|Population of Rhode Island (2020 census)
+census|1455271|Population of Hawaii (2020 census)
+census|8804190|Population of New York City (2020 census)
+census|3898747|Population of Los Angeles (2020 census)
+census|2746388|Population of Chicago (2020 census)
+census|2304580|Population of Houston (2020 census)
+census|1608139|Population of Phoenix (2020 census)
+census|1603797|Population of Philadelphia (2020 census)
+census|1434625|Population of San Antonio (2020 census)
+census|1386932|Population of San Diego (2020 census)
+census|1304379|Population of Dallas (2020 census)
+census|873965|Population of San Francisco (2020 census)
+census|737015|Population of Seattle (2020 census)
+census|715522|Population of Denver (2020 census)
+census|675647|Population of Boston (2020 census)
+census|641903|Population of Las Vegas (2020 census)
+census|442241|Population of Miami (2020 census)
+census|331449281|Population of the United States (2020 census)
+census|36991981|Population of Canada (2021 census)
+census|25422788|Population of Australia (2021 census)
+census|5123163|Population of New Zealand (2023 census)... no
+census|67081234|Population of the UK (2021 census, about)... no
+crowd|199854|Official attendance at the 1950 World Cup final at the Maracanã... no
+crowd|173850|Official attendance at the 1950 World Cup final in Rio
+crowd|107601|Seating capacity of Michigan Stadium
+crowd|90000|Seating capacity of Wembley Stadium
+crowd|99354|Seating capacity of Camp Nou... no
+crowd|400000|Attendance at Woodstock (about)
+crowd|3500000|Attendance at Rod Stewart's 1994 Copacabana concert (claimed)
+crowd|1000000|Crowd at Obama's 2009 inauguration... no
+crowd|1800000|Crowd at Obama's first inauguration (about)
+crowd|257325|Seating capacity of the Indianapolis Motor Speedway (permanent seats, about)
+crowd|56000|Seating capacity of Yankee Stadium... no
+crowd|46537|Seating capacity of Yankee Stadium (about)
+crowd|41649|Seating capacity of Fenway Park... no
+crowd|37755|Seating capacity of Fenway Park (about)
+crowd|19812|Seating capacity of Madison Square Garden for basketball
+crowd|21000|Seating capacity of Madison Square Garden... no
+crowd|2600|Seats in the Sydney Opera House... no
+crowd|5738|Seats in Radio City Music Hall... no
+crowd|5960|Seats in Radio City Music Hall (about)
+crowd|80000|Seating capacity of the Roman Colosseum (about)
+crowd|150000|Seating capacity of Rome's Circus Maximus (about)
+crowd|114000|Capacity of Rungrado May Day Stadium, North Korea (reported)
+crowd|132000|Capacity of the Narendra Modi Stadium in India
+crowd|1500|People who worked on the Mona Lisa... no
+crowd|2224|People aboard the Titanic (about)
+crowd|1500|People who died on the Titanic (about)
+crowd|706|People who survived the Titanic (about)
+crowd|853|Passengers an A380 can carry in an all-economy layout
+crowd|660|Passengers a Boeing 747 can carry, high-density layout... no
+crowd|7600|Guests Icon of the Seas can carry, maximum (about)
+crowd|5000|Crew on a Nimitz-class carrier with air wing (about)
+#in
+human|107.1|Height of Robert Wadlow, tallest person ever
+human|98.8|Height of Sultan Kösen, tallest living man
+human|85|Height of Shaquille O'Neal
+human|91|Height of Manute Bol... no
+human|91|Height of Manute Bol
+human|87|Height of Yao Ming... no
+human|90|Height of Yao Ming
+human|66|Height of Tom Cruise... no
+human|69|Average height of a US man (about)
+human|64|Average height of a US woman (about)
+human|78|Height of Michael Jordan
+human|81|Height of LeBron James
+human|65|Height of Muggsy Bogues... no
+human|63|Height of Muggsy Bogues
+human|76|Height of Abraham Lincoln
+human|62|Height of Queen Victoria... no
+human|70|Height of Napoleon (about, he wasn't short)... no
+human|67|Height of Napoleon (about)
+human|20|Length of a newborn baby (about)
+human|21.5|Height of Chandra Bahadur Dangi, shortest adult ever
+human|18|Length of a human femur... no
+human|11.5|Length of an average man's foot... no
+human|5.2|Length of an average adult penis... no
+thing|29.5|Circumference of an NBA basketball
+thing|9|Circumference of a baseball
+thing|27.5|Diameter of a basketball hoop... no
+thing|18|Diameter of a basketball hoop
+thing|4.25|Diameter of a golf hole
+thing|1.68|Diameter of a golf ball
+thing|2.7|Diameter of a tennis ball... no
+thing|8.5|Width of a sheet of US letter paper
+thing|11|Height of a sheet of US letter paper
+thing|6.14|Width of a US dollar bill
+thing|0.75|Diameter of a US penny
+thing|0.955|Diameter of a US quarter
+thing|12|Diameter of a vinyl LP record
+thing|4.7|Diameter of a CD
+thing|6.1|Screen size of an iPhone 15 (diagonal)
+thing|55|Most popular TV screen size in the US (about)
+thing|26|Typical bike wheel size... no
+thing|42|Height of a standard kitchen... no
+thing|36|Height of a standard kitchen counter
+thing|30|Height of a standard desk... no
+thing|80|Height of a standard US interior door
+thing|17|Height of a standard toilet seat... no
+thing|7.5|Height of a standard stair step (about)
+thing|39.37|Length of a meter
+thing|12|Inches in a foot... no
+thing|72|Length of a king-size mattress... no
+thing|80|Length of a king-size mattress
+thing|76|Width of a king-size mattress
+weather|675|Most snow in one season in the US (Mount Baker, 1998-99)... no
+weather|1140|Most snow in one season in the US, Mount Baker (1998-99)
+weather|76|Most snow in one day in the US (Silver Lake, Colorado, 1921)
+weather|42|Average yearly rainfall in New York City... no
+weather|47|Average yearly rainfall in New York City (about)
+weather|15|Average yearly rainfall in Los Angeles (about)
+weather|38|Average yearly rainfall in Seattle (about)
+weather|62|Average yearly rainfall in Miami (about)
+weather|467|Average yearly rainfall in Mawsynram, India, wettest place (about)
+weather|2.5|Average yearly rainfall in Death Valley... no
+weather|2|Average yearly rainfall in Death Valley (about)
+weather|8|Diameter of the largest hailstone recorded in the US (South Dakota, 2010)
+weather|1.4|Inches sea level has risen... no
+#m
+jump|2.45|Men's high jump world record
+jump|18.29|Men's triple jump world record
+jump|8.95|Men's long jump world record
+jump|6.30|Men's pole vault world record (Duplantis, 2025)... no
+jump|7.52|Women's long jump world record
+jump|2.10|Women's high jump world record (2024)
+jump|15.74|Women's triple jump world record
+jump|23.56|Men's shot put world record
+jump|98.48|Men's javelin world record
+jump|86.74|Men's hammer throw world record
+jump|72.28|Women's javelin... no
+jump|50|Length of an Olympic pool
+jump|10|Height of the highest Olympic diving platform
+jump|400|Length of a standard running track lap
+jump|42195|Length of a marathon
+jump|100|Length of a football pitch... no
+jump|11|Height of the tallest man-made wave surfed... no
+jump|26.21|Height of the biggest wave ever surfed (Nazaré, 2020)
+jump|38900|Height of Felix Baumgartner's 2012 skydive... no
+jump|39045|Height of Felix Baumgartner's 2012 skydive
+jump|41419|Height of Alan Eustace's 2014 skydive
+jump|214|Deepest free dive without fins... no
+jump|130|Deepest free dive on a single breath, constant weight (about)
+jump|332|Deepest scuba dive ever (Ahmed Gabr, 2014)
+jump|10935|Depth of the Challenger Deep (about)
+jump|3800|Depth of the Titanic wreck (about)
+jump|1500|Depth... no

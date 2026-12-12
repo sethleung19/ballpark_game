@@ -1,0 +1,357 @@
+#n
+body|206|Number of bones in the adult human body
+body|270|Number of bones in a newborn baby (about)
+body|22|Number of bones in the adult human skull
+body|32|Number of teeth in an adult human mouth
+body|20|Number of baby teeth a child has
+body|24|Number of ribs in the human body
+body|33|Number of vertebrae in the human spine
+body|27|Number of bones in one human hand
+body|26|Number of bones in one human foot
+body|46|Number of chromosomes in a human cell
+body|600|Number of muscles in the human body (about)
+body|100|Number of hairs the average person sheds a day (about)
+body|20000|Number of breaths an adult takes in a day (about)
+body|100000|Number of times the heart beats in a day (about)
+body|15|Number of times the average person blinks a minute (about)
+body|10000|Number of taste buds on the human tongue (about)
+body|86|Number of neurons in the human brain, in billions (about)
+body|37|Number of trillions of cells in the human body (about)
+games|64|Number of squares on a chessboard
+games|32|Number of pieces on a chessboard at the start
+games|52|Number of cards in a standard deck, no jokers
+games|78|Number of cards in a tarot deck
+games|108|Number of cards in a classic Uno deck
+games|100|Number of tiles in an English Scrabble set
+games|144|Number of tiles in a mahjong set
+games|28|Number of tiles in a double-six domino set
+games|40|Number of spaces on a Monopoly board
+games|28|Number of properties you can buy in Monopoly
+games|21|Number of dots on a standard die
+games|43|Number of quintillions of possible Rubik's Cube positions (about)
+games|180|Highest possible score with three darts
+games|300|Highest possible score in ten-pin bowling
+games|147|Highest possible break in snooker (standard)
+games|15|Number of red balls in snooker
+games|15|Number of checkers each player starts with in backgammon
+games|12|Number of checkers each player starts with in checkers
+games|361|Number of points on a Go board
+games|6|Number of colors on a Rubik's Cube
+games|54|Number of colored stickers on a Rubik's Cube
+games|151|Number of Pokémon in the original games
+games|1025|Number of Pokémon as of Scarlet and Violet's final DLC
+music|88|Number of keys on a standard piano
+music|47|Number of strings on a concert harp
+music|6|Number of strings on a standard guitar
+music|4|Number of strings on a violin
+music|9|Number of symphonies Beethoven completed
+music|41|Number of symphonies Mozart wrote (traditional count)
+music|104|Number of symphonies Haydn wrote (traditional count)
+music|20|Number of Beatles singles that hit No. 1 in the US
+music|626|Number of works in the Köchel catalogue of Mozart's music
+music|154|Number of sonnets Shakespeare wrote
+music|37|Number of plays usually credited to Shakespeare (about)
+music|3|Number of movements in a typical concerto
+world|193|Number of UN member states
+world|54|Number of UN member states in Africa
+world|50|Number of US states
+world|13|Number of original American colonies
+world|12|Number of countries in South America
+world|27|Number of countries in the European Union
+world|195|Number of countries in the world, including two UN observers
+world|14|Number of countries bordering China
+world|14|Number of countries bordering Russia
+world|9|Number of countries bordering Germany
+world|10|Number of countries the Danube flows through
+world|11|Number of countries the Nile basin covers
+world|24|Number of time zones on Earth, one per hour
+world|11|Number of time zones Russia spans
+world|5|Number of oceans on Earth
+world|7|Number of continents
+world|16|Number of countries that use the British monarch as head of state... no
+world|23|Number of official languages of the EU... no
+world|24|Number of official languages of the EU
+world|11|Number of official languages of South Africa... no
+world|12|Number of official languages of South Africa
+world|22|Number of languages recognized in India's constitution
+world|7000|Number of living languages in the world (about)
+world|17000|Number of islands in Indonesia (about)
+world|7641|Number of islands in the Philippines
+world|10000|Number of lakes in Minnesota (state motto, about)
+world|3143|Number of counties and county equivalents in the US... no
+world|64|Number of parishes in Louisiana
+world|254|Number of counties in Texas
+world|62|Number of counties in New York State
+world|58|Number of counties in California
+world|63|Number of US national parks
+world|50|Number of stars on the US flag
+world|13|Number of stripes on the US flag
+world|1|Number of US states that border only one other state... no
+government|100|Number of seats in the US Senate
+government|435|Number of voting seats in the US House
+government|538|Number of Electoral College votes
+government|270|Electoral votes needed to win the US presidency
+government|9|Number of justices on the US Supreme Court
+government|27|Number of amendments to the US Constitution
+government|10|Number of amendments in the Bill of Rights
+government|650|Number of seats in the UK House of Commons
+government|343|Number of seats in the Canadian House of Commons
+government|15|Number of members of the UN Security Council
+government|5|Number of permanent members of the UN Security Council
+government|16|Abraham Lincoln's number in the order of US presidents
+government|32|Franklin D. Roosevelt's number in the order of US presidents
+government|35|John F. Kennedy's number in the order of US presidents
+government|44|Barack Obama's number in the order of US presidents
+government|1|George Washington's number in the order of US presidents... no
+government|26|Theodore Roosevelt's number in the order of US presidents
+government|40|Ronald Reagan's number in the order of US presidents
+government|3|Thomas Jefferson's number in the order of US presidents
+government|7|Andrew Jackson's number in the order of US presidents
+government|18|Ulysses S. Grant's number in the order of US presidents
+government|34|Dwight D. Eisenhower's number in the order of US presidents
+government|12|Number of years FDR... no
+science|118|Number of elements on the periodic table
+science|92|Number of naturally occurring elements (about)
+science|79|Atomic number of gold
+science|6|Atomic number of carbon
+science|26|Atomic number of iron
+science|8|Atomic number of oxygen
+science|47|Atomic number of silver
+science|29|Atomic number of copper
+science|82|Atomic number of lead
+science|92|Atomic number of uranium
+science|80|Atomic number of mercury
+science|50|Atomic number of tin
+science|13|Atomic number of aluminum
+science|11|Atomic number of sodium
+science|20|Atomic number of calcium
+science|17|Atomic number of chlorine
+science|78|Atomic number of platinum
+science|2|Atomic number of helium
+science|10|Atomic number of neon
+science|8|Number of planets in the solar system
+science|95|Number of known moons of Jupiter as of 2023
+science|146|Number of known moons of Saturn as of 2023
+science|16|Number of known moons of Neptune... no
+science|5|Number of moons of Pluto
+science|2|Number of moons of Mars
+science|88|Number of official constellations
+science|12|Number of people who have walked on the Moon
+science|24|Number of people who have flown to the Moon
+science|6|Number of Apollo missions that landed on the Moon
+science|135|Number of Space Shuttle missions flown
+science|5|Number of Space Shuttle orbiters that flew in space
+science|20|Number of amino acids that make up human proteins
+science|3|Number of hearts an octopus has
+science|8|Number of arms an octopus has
+science|10|Number of arms and tentacles a squid has
+science|5|Number of arms on a typical starfish
+science|6|Number of legs on an insect
+science|8|Number of legs on a spider
+science|8|Number of eyes most spiders have
+science|4|Number of stomach chambers a cow has
+science|7|Number of neck bones in a giraffe
+science|7|Number of neck bones in a human
+science|42|Number of teeth an adult dog has
+science|30|Number of teeth an adult cat has
+science|300|Number of teeth a great white shark has at once (about)
+science|1400|Number of species of bats (about)
+science|11000|Number of species of birds (about)
+science|5000|Number of eyes... no
+science|1350|Number of potentially active volcanoes on land (about)
+science|9|Number of lives a cat has, according to US folklore
+science|28|Number of days for the Moon to circle Earth relative to the stars... no
+sport|11|Number of players per side on a soccer field
+sport|11|Number of players per side on an American football field
+sport|5|Number of players per side on a basketball court
+sport|9|Number of players per side on a baseball field
+sport|6|Number of players per side on an ice hockey rink
+sport|15|Number of players per side in rugby union
+sport|13|Number of players per side in rugby league
+sport|7|Number of players per side in water polo
+sport|6|Number of players per side in volleyball
+sport|18|Number of holes on a standard golf course
+sport|14|Number of clubs allowed in a golfer's bag
+sport|336|Number of dimples on a typical golf ball (about)
+sport|108|Number of stitches on a baseball
+sport|32|Number of teams in the NFL
+sport|30|Number of teams in the NBA
+sport|30|Number of teams in MLB
+sport|32|Number of teams in the NHL
+sport|20|Number of teams in the English Premier League
+sport|48|Number of teams in the 2026 FIFA World Cup
+sport|32|Number of teams in the 2022 FIFA World Cup
+sport|42|Number of games each team plays in an MLB season... no
+sport|162|Number of games in an MLB regular season
+sport|82|Number of games in an NBA regular season
+sport|82|Number of games in an NHL regular season
+sport|17|Number of games in an NFL regular season
+sport|38|Number of games in a Premier League season
+sport|42.2|Number of kilometers in a marathon
+sport|10|Number of events in a decathlon
+sport|7|Number of events in a heptathlon
+sport|206|Number of nations at the Paris 2024 Olympics... no
+sport|329|Number of medal events at the Paris 2024 Olympics
+sport|8|Number of lanes in an Olympic pool... no
+sport|28|Number of Olympic medals Michael Phelps won
+sport|23|Number of Olympic gold medals Michael Phelps won
+sport|11|Number of Olympic medals Simone Biles has won
+sport|18|Number of Olympic medals Larisa Latynina won
+sport|8|Number of Olympic gold medals Usain Bolt kept
+sport|23|Number of Grand Slam singles titles Serena Williams won
+sport|20|Number of Grand Slam singles titles Roger Federer won
+sport|22|Number of Grand Slam singles titles Steffi Graf won
+sport|22|Number of Grand Slam singles titles Rafael Nadal won
+sport|14|Number of French Open singles titles Rafael Nadal won
+sport|8|Number of Wimbledon singles titles Roger Federer won
+sport|9|Number of Wimbledon singles titles Martina Navratilova won
+sport|18|Number of major golf championships Jack Nicklaus won
+sport|15|Number of major golf championships Tiger Woods won
+sport|7|Number of Super Bowls Tom Brady won
+sport|6|Number of NBA titles Michael Jordan won
+sport|11|Number of NBA titles Bill Russell won
+sport|7|Number of Formula 1 titles Lewis Hamilton won
+sport|7|Number of Formula 1 titles Michael Schumacher won
+sport|5|Number of FIFA World Cups Brazil has won
+sport|8|Number of Ballon d'Or awards Lionel Messi won
+sport|5|Number of Ballon d'Or awards Cristiano Ronaldo won
+sport|27|Number of World Series titles the New York Yankees have won
+sport|24|Number of Stanley Cups the Montreal Canadiens have won
+sport|17|Number of NBA titles the Boston Celtics had won before 2024
+sport|894|Number of NHL goals Wayne Gretzky scored in his career
+sport|2857|Number of NHL points Wayne Gretzky scored in his career
+sport|1963|Number of NHL assists Wayne Gretzky had in his career
+sport|801|Number of NHL goals Gordie Howe scored in his career
+sport|714|Number of home runs Babe Ruth hit in his career
+sport|762|Number of home runs Barry Bonds hit in his career
+sport|755|Number of home runs Hank Aaron hit in his career
+sport|73|Most home runs in one MLB season (Bonds, 2001)
+sport|62|Home runs Aaron Judge hit in 2022
+sport|61|Home runs Roger Maris hit in 1961
+sport|4256|Number of career hits for Pete Rose
+sport|4189|Number of career hits for Ty Cobb
+sport|511|Number of career wins for pitcher Cy Young
+sport|5714|Number of career strikeouts for Nolan Ryan
+sport|262|Number of hits Ichiro got in 2004, a season record
+sport|191|Number of RBIs Hack Wilson had in 1930, a season record
+sport|232|Number of walks Barry Bonds drew in 2004, a season record
+sport|2632|Consecutive games Cal Ripken Jr. played
+sport|56|Length of Joe DiMaggio's hitting streak in games
+sport|100|Most points Wilt Chamberlain scored in one NBA game
+sport|81|Most points Kobe Bryant scored in one NBA game
+sport|69|Most points Michael Jordan scored in one NBA game
+sport|32292|Number of career NBA points Michael Jordan scored
+sport|38387|Number of career NBA points Kareem Abdul-Jabbar scored
+sport|33643|Number of career NBA points Kobe Bryant scored
+sport|31419|Number of career NBA points Wilt Chamberlain scored
+sport|23924|Number of career NBA rebounds for Wilt Chamberlain
+sport|21620|Number of career NBA rebounds for Bill Russell
+sport|17440|Number of career NBA rebounds for Kareem Abdul-Jabbar
+sport|15806|Number of career NBA assists for John Stockton
+sport|3237|Number of three-pointers Ray Allen made in the regular season... no
+sport|402|Three-pointers Stephen Curry made in the 2015-16 season
+sport|33|Length of the Lakers' 1971-72 winning streak in games
+sport|73|Number of games the Warriors won in 2015-16
+sport|72|Number of games the Bulls won in 1995-96
+sport|50|Wilt Chamberlain's points per game in 1961-62 (about)
+sport|18355|Career rushing yards for Emmitt Smith
+sport|22895|Career receiving yards for Jerry Rice
+sport|16726|Career rushing yards for Walter Payton
+sport|89214|Career passing yards for Tom Brady
+sport|649|Career touchdown passes for Tom Brady
+sport|55|Touchdown passes Peyton Manning threw in 2013, a season record
+sport|2105|Rushing yards Eric Dickerson ran in 1984, a season record
+sport|22.5|Sacks Michael Strahan had in 2001
+sport|260|Career goals Alan Shearer scored in the Premier League
+sport|91|Goals Lionel Messi scored in calendar year 2012
+sport|13|Goals Just Fontaine scored at the 1958 World Cup, a record
+sport|16|Career World Cup goals for Miroslav Klose, a record
+sport|70.5|Number of hot dogs and buns Joey Chestnut ate to win Nathan's 2025 contest
+sport|76|Joey Chestnut's hot dog record at Nathan's (2021)
+sport|33|Number of hot dogs and buns Miki Sudo ate to win Nathan's 2025 women's contest
+pop|9|Number of films in the main Star Wars saga
+pop|7|Number of Harry Potter books
+pop|199|Number of chapters in the seven Harry Potter books
+pop|8|Number of Harry Potter films
+pop|3|Number of films in the original Lord of the Rings trilogy
+pop|236|Number of episodes of Friends
+pop|201|Number of episodes of The Office (US)
+pop|62|Number of episodes of Breaking Bad
+pop|73|Number of episodes of Game of Thrones
+pop|180|Number of episodes of Seinfeld
+pop|26|Number of James Bond films made by Eon Productions... no
+pop|25|Number of official Eon James Bond films
+pop|11|Number of Oscars won by Titanic
+pop|11|Number of Oscars won by Ben-Hur
+pop|11|Number of Oscars won by The Return of the King
+pop|14|Number of Oscar nominations for La La Land
+pop|21|Number of Oscars Meryl Streep has been nominated for
+pop|3|Number of acting Oscars Meryl Streep has won
+pop|4|Number of acting Oscars Katharine Hepburn won
+pop|26|Number of Oscars Walt Disney won
+pop|101|Number of Dalmatians in the Disney title
+pop|7|Number of dwarfs with Snow White
+pop|12|Number of days of Christmas in the song
+pop|39|Number of books in the Old Testament (Protestant)
+pop|27|Number of books in the New Testament
+pop|66|Number of books in the Protestant Bible
+pop|10|Number of commandments
+pop|114|Number of chapters (surahs) in the Quran
+pop|26|Number of letters in the English alphabet
+pop|13|Number of letters in the Hawaiian alphabet
+pop|24|Number of letters in the Greek alphabet
+pop|33|Number of letters in the Russian alphabet
+pop|28|Number of letters in the Arabic alphabet
+pop|22|Number of letters in the Hebrew alphabet
+pop|14|Number of letters in the Korean alphabet's basic consonants
+pop|2136|Number of kanji on Japan's official everyday-use list
+pop|140|Original character limit of a tweet
+pop|160|Character limit of a classic SMS text
+pop|280|Character limit of a standard post on X today
+pop|128|Number of characters in the original ASCII set
+pop|1|Number of times you need to... no
+pop|31|Number of flavors in Baskin-Robbins' famous slogan
+pop|57|Number of varieties in the old Heinz slogan
+pop|23|Number of flavors in Dr Pepper, according to the company
+pop|11|Number of herbs and spices in KFC's original recipe
+pop|1000|Number of years in a millennium... no
+pop|9|Number of Supreme Court... no
+pop|5|Number of rings on the Olympic flag
+pop|12|Number of signs in the Western zodiac
+pop|12|Number of animals in the Chinese zodiac
+pop|30|Number of balls in a game of Bingo... no
+pop|75|Number of balls in American bingo
+pop|90|Number of balls in UK bingo
+pop|10|Number of pins in ten-pin bowling... no
+pop|365|Number of days in a common year
+pop|366|Number of days in a leap year
+pop|52|Number of weeks in a year (about)
+pop|168|Number of hours in a week
+pop|1440|Number of minutes in a day
+pop|8760|Number of hours in a common year
+pop|86400|Number of seconds in a day
+pop|604800|Number of seconds in a week
+pop|525600|Number of minutes in a year
+pop|31536000|Number of seconds in a 365-day year
+pop|2629800|Number of seconds in an average month... no
+pop|1000|Number of grams in a kilogram... no
+pop|5280|Number of feet in a mile
+pop|1760|Number of yards in a mile
+pop|63360|Number of inches in a mile
+pop|43560|Number of square feet in an acre
+pop|640|Number of acres in a square mile
+pop|16|Number of ounces in a pound
+pop|2000|Number of pounds in a US ton
+pop|128|Number of fluid ounces in a US gallon
+pop|231|Number of cubic inches in a US gallon
+pop|360|Number of degrees in a circle
+pop|180|Number of degrees in a triangle
+pop|540|Number of degrees in a pentagon's interior angles
+pop|720|Number of degrees in a hexagon's interior angles
+pop|1024|Number of bytes in a kibibyte
+pop|255|Highest value of one byte
+pop|65535|Highest value of a 16-bit unsigned number
+pop|1440|Number of minutes in a day... no
+pop|100|Number of tiles in Scrabble... no
+pop|100|Number of yards between NFL goal lines
+pop|120|Number of yards in an NFL field, end zones included

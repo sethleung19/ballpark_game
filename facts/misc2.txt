@@ -1,0 +1,249 @@
+#s
+record|9.58|Men's 100 m world record time (Bolt)
+record|19.19|Men's 200 m world record time (Bolt)
+record|43.03|Men's 400 m world record time (van Niekerk)
+record|10.49|Women's 100 m world record time (Florence Griffith-Joyner)
+record|21.34|Women's 200 m world record time (Florence Griffith-Joyner)
+record|47.60|Women's 400 m world record time (Marita Koch)
+record|100.91|Men's 800 m world record time
+record|206|Men's 1500 m world record time
+record|223.13|Men's mile world record time
+record|239.4|Roger Bannister's first sub-4-minute mile time
+record|12.80|Men's 110 m hurdles world record time... no
+record|46.86|Men's 100 m freestyle swimming world record time... no
+record|46.4|Men's 100 m freestyle swimming world record time (about)
+record|20.91|Men's 50 m freestyle swimming world record time
+record|3.13|Fastest Rubik's Cube solve ever (Max Park, 2023)... no
+record|3.05|Fastest Rubik's Cube solve ever (Xuanyi Geng, 2025)
+record|36|Length of the Wright brothers' first flight... no
+record|12|Duration of the Wright brothers' first flight
+record|108|Length of Yuri Gagarin's spaceflight in minutes... no
+record|8.5|Time for light from the Moon... no
+record|1.3|Time for light to travel from the Moon to Earth (about)
+record|499|Time for light to travel from the Sun to Earth (about)
+record|24|Time a professional basketball team has to shoot, NBA shot clock
+record|40|Length of the NFL play clock
+record|90|Length of time a golf player... no
+record|25|Time a chess player... no
+record|60|Length of a round of the TV show... no
+record|30|Length of a typical TV ad... no
+record|180|Length of a round in pro boxing
+record|300|Length of a round in UFC
+record|8|Time a bull rider must stay on to score
+record|17|Length of a typical TV commercial break... no
+music|355|Length of Bohemian Rhapsody
+music|482|Length of Stairway to Heaven
+music|431|Length of Hey Jude
+music|358|Length of Thriller... no
+music|357|Length of Michael Jackson's Thriller (album version)
+music|200|Length of Shake It Off... no
+music|293|Length of Smells Like Teen Spirit... no
+music|301|Length of Smells Like Teen Spirit
+music|273|Length of 4′33″... no
+music|273|Length of John Cage's silent piece 4′33″
+music|231|Length of Billie Jean... no
+music|294|Length of Billie Jean
+music|187|Length of Old Town Road (remix)... no
+music|113|Length of Old Town Road (original)
+music|210|Length of Blinding Lights... no
+music|200|Length of Blinding Lights
+music|263|Length of Hotel California... no
+music|391|Length of Hotel California
+music|551|Length of November Rain... no
+music|537|Length of November Rain
+music|221|Length of Rolling in the Deep... no
+music|228|Length of Rolling in the Deep
+#min
+movie|195|Runtime of Titanic (1997)
+movie|181|Runtime of Avengers: Endgame
+movie|175|Runtime of The Godfather
+movie|81|Runtime of Toy Story
+movie|88|Runtime of The Lion King (1994)
+movie|102|Runtime of Frozen (2013)
+movie|238|Runtime of Gone with the Wind
+movie|227|Runtime of Lawrence of Arabia... no
+movie|228|Runtime of Lawrence of Arabia (restored)
+movie|201|Runtime of The Return of the King (theatrical)
+movie|180|Runtime of Oppenheimer
+movie|162|Runtime of Avatar
+movie|152|Runtime of The Dark Knight
+movie|169|Runtime of Interstellar
+movie|142|Runtime of Forrest Gump
+movie|154|Runtime of Pulp Fiction
+movie|136|Runtime of The Matrix
+movie|121|Runtime of Star Wars (1977)
+movie|116|Runtime of Back to the Future
+movie|127|Runtime of Jurassic Park
+movie|124|Runtime of Jaws
+movie|96|Runtime of Finding Nemo... no
+movie|100|Runtime of Finding Nemo
+movie|83|Runtime of Snow White and the Seven Dwarfs
+movie|101|Runtime of The Wizard of Oz... no
+movie|102|Runtime of The Wizard of Oz
+movie|114|Runtime of Barbie
+movie|130|Runtime of Inception... no
+movie|148|Runtime of Inception
+movie|209|Runtime of The Irishman
+movie|206|Runtime of Killers of the Flower Moon
+movie|90|Length of a soccer match, regulation
+movie|60|Length of an NFL game, regulation
+movie|48|Length of an NBA game, regulation
+movie|60|Length of an NHL game, regulation
+movie|40|Length of a college basketball game, regulation
+movie|80|Length of a rugby union match, regulation
+movie|13|Length of the halftime show... no
+movie|12|Length of an NBA quarter
+movie|15|Length of an NFL quarter
+movie|20|Length of an NHL period
+movie|45|Length of a soccer half
+time|120|Length of the 2023 marathon world record, in whole minutes... no
+time|121|Kelvin Kiptum's marathon world record, rounded to the minute
+time|135|Paula Radcliffe's marathon best (2003), rounded to the minute
+time|108|Length of Yuri Gagarin's spaceflight
+time|8|Time for sunlight to reach Earth (about)
+time|90|Time for the ISS to circle Earth once (about)
+time|1440|Minutes in a day... no
+time|22|Length of a typical sitcom episode without ads (about)
+time|42|Length of a typical hour-long TV drama without ads (about)
+time|18|Maximum length of a TED talk
+time|7|Length of the shortest war in history, Anglo-Zanzibar (about 38 minutes)... no
+time|38|Length of the Anglo-Zanzibar War, the shortest war on record (about)
+time|11|Length of Ham the chimp's... no
+time|15|Length of Alan Shepard's first US spaceflight (about)
+time|152|Length of Neil Armstrong's moonwalk (about)
+time|26|Average US commute, one way (about)
+time|5|Time it takes to boil... no
+time|4|Time to soft-boil an egg (about)... no
+time|20|Time a cat... no
+time|25|Length of a pomodoro work session
+time|50|Length of a therapy hour
+time|3|Length of a TV ad break... no
+#yrs
+age|35|Mozart's age at death
+age|56|Beethoven's age at death
+age|65|J. S. Bach's age at death
+age|52|Shakespeare's age at death
+age|76|Einstein's age at death
+age|84|Isaac Newton's age at death
+age|37|Vincent van Gogh's age at death
+age|91|Pablo Picasso's age at death
+age|67|Leonardo da Vinci's age at death
+age|88|Michelangelo's age at death
+age|56|Abraham Lincoln's age at death
+age|46|JFK's age at death
+age|39|Martin Luther King Jr.'s age at death
+age|51|Napoleon's age at death
+age|32|Alexander the Great's age at death
+age|27|Jimi Hendrix's age at death
+age|27|Kurt Cobain's age at death
+age|42|Elvis Presley's age at death
+age|50|Michael Jackson's age at death
+age|36|Marilyn Monroe's age at death
+age|79|Charles Darwin's age at death... no
+age|73|Charles Darwin's age at death
+age|86|Thomas Edison's age at death... no
+age|84|Thomas Edison's age at death
+age|96|Queen Elizabeth II's age at death
+age|81|Queen Victoria's age at death
+age|90|Winston Churchill's age at death
+age|78|Mahatma Gandhi's age at death
+age|95|Nelson Mandela's age at death
+age|122|Age of Jeanne Calment, oldest person ever verified
+age|43|JFK's age at his inauguration
+age|69|Ronald Reagan's age at his first inauguration
+age|47|Barack Obama's age at his first inauguration
+age|78|Joe Biden's age at his inauguration
+age|42|Theodore Roosevelt's age when he became president
+age|57|George Washington's age at his first inauguration
+age|70|Donald Trump's age at his first inauguration
+age|39|Age at which Napoleon... no
+age|26|Einstein's age in his "miracle year" of 1905
+age|17|Mozart's age... no
+age|38|Neil Armstrong's age on the Moon
+age|77|John Glenn's age on his last spaceflight
+age|90|William Shatner's age when he flew to space
+age|19|Age of Joan of Arc at death
+age|21|Mark Zuckerberg's age when he... no
+age|25|Age to rent a car without fees in the US, usually
+age|35|Minimum age to be US president
+age|30|Minimum age to be a US senator
+age|25|Minimum age to be a US representative
+age|18|US voting age
+age|21|US drinking age
+age|16|Age Tiger Woods... no
+age|15|Age Pelé... no
+age|17|Pelé's age when he won his first World Cup
+age|16|Age Bobby Fischer... no
+age|41|Tom Brady's age at his last Super Bowl win... no
+age|43|Tom Brady's age at his last Super Bowl win
+age|45|George Foreman's age when he regained the heavyweight title
+age|38|Serena Williams's age... no
+age|50|Average lifespan... no
+life|79|US life expectancy... no
+life|84|Life expectancy in Japan (about)
+life|77|Life expectancy in the US, 2022 (about)
+life|73|Average global life expectancy (about)
+life|190|Age of Jonathan the tortoise, oldest known land animal in 2022 (about)
+life|400|Age of the oldest known Greenland shark (estimated)
+life|200|Lifespan of a bowhead whale, maximum (about)
+life|70|Lifespan of an elephant in the wild (about)
+life|15|Lifespan of a house cat (about)
+life|12|Lifespan of a dog, average (about)
+life|30|Lifespan of a horse (about)
+life|80|Lifespan of a macaw, maximum (about)
+life|100|Lifespan of a giant tortoise, typical (about)
+life|50|Lifespan of a chimpanzee (about)
+life|20|Lifespan of a cow (about)
+life|2|Lifespan of a mouse (about)
+life|4800|Age of Methuselah, a bristlecone pine (about)
+life|1|Lifespan of a worker honeybee in summer, as a fraction... no
+time|11|Length of a solar cycle (about)
+time|76|Time between appearances of Halley's Comet (about)
+time|12|Years for Jupiter to orbit the Sun (about)
+time|29|Years for Saturn to orbit the Sun (about)
+time|84|Years for Uranus to orbit the Sun
+time|165|Years for Neptune to orbit the Sun
+time|248|Years for Pluto to orbit the Sun
+time|116|Length of the Hundred Years' War
+time|30|Length of the Thirty Years' War
+time|27|Years Nelson Mandela spent in prison
+time|63|Years Queen Victoria reigned
+time|70|Years Queen Elizabeth II reigned
+time|72|Years Louis XIV reigned
+time|12|Years FDR served as president
+time|22|Years construction of the Taj Mahal took (about)
+time|182|Years Sagrada Família had been under construction by 2026... no
+time|144|Years Sagrada Família has been under construction, as of 2026
+time|1000|Years in a millennium... no
+time|4|Years in a US presidential term
+time|6|Years in a US Senate term
+time|2|Years in a US House term
+time|5|Years an Olympic... no
+time|10|Years between US censuses
+time|50|Years for a golden anniversary
+time|25|Years for a silver anniversary
+time|60|Years for a diamond anniversary
+time|13|Years a periodical cicada brood can wait underground (short brood)
+time|17|Years a periodical cicada brood waits underground (long brood)
+#dB
+sound|0|Quietest sound a healthy human can hear
+sound|30|Loudness of a whisper (about)
+sound|60|Loudness of normal conversation (about)
+sound|70|Loudness of a vacuum cleaner (about)
+sound|85|Loudness where long exposure starts to damage hearing (about)
+sound|90|Loudness of a lawn mower (about)
+sound|110|Loudness of a chainsaw (about)
+sound|115|Loudness of a loud rock concert (about)
+sound|120|Loudness of a thunderclap nearby (about)
+sound|121.7|Loudest human shout on record (Annalisa Wray, 2000)
+sound|140|Loudness of a jet engine at takeoff, nearby (about)
+sound|142.2|Loudest crowd roar at an outdoor stadium (Kansas City, 2014)
+sound|172|Loudness of the Krakatoa eruption 100 miles away (estimated)
+sound|130|Loudness of a balloon popping close to the ear (about)
+sound|80|Loudness of city traffic from inside a car (about)
+sound|112.4|Loudest burp on record (2021)
+sound|50|Loudness of moderate rainfall (about)
+sound|20|Loudness of rustling leaves (about)
+sound|105|Loudness of a dog's bark close by... no
+sound|100|Loudness of a motorcycle up close (about)
+sound|150|Loudness of a fighter jet at 80 feet... no

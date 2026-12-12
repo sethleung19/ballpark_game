@@ -1,0 +1,132 @@
+#ft
+skyscraper|2717|Height of the Burj Khalifa
+skyscraper|2227|Height of Merdeka 118 in Kuala Lumpur
+skyscraper|2073|Height of Shanghai Tower
+skyscraper|1972|Height of the Abraj Al-Bait Clock Tower in Mecca
+skyscraper|1819|Height of Lotte World Tower in Seoul
+skyscraper|1776|Height of One World Trade Center
+skyscraper|1667|Height of Taipei 101
+skyscraper|1483|Height of the Petronas Towers
+skyscraper|1451|Height of Willis Tower in Chicago
+skyscraper|1454|Height of the Empire State Building, including its antenna
+skyscraper|1250|Height of the Empire State Building, to the roof
+skyscraper|1046|Height of the Chrysler Building
+skyscraper|1550|Height of Central Park Tower in New York
+skyscraper|1396|Height of 432 Park Avenue
+skyscraper|1016|Height of The Shard in London
+skyscraper|853|Height of the Transamerica Pyramid
+landmark|1083|Height of the Eiffel Tower
+landmark|1815|Height of the CN Tower
+landmark|605|Height of Seattle's Space Needle
+landmark|630|Height of the Gateway Arch in St. Louis
+landmark|555|Height of the Washington Monument
+landmark|305|Height of the Statue of Liberty, ground to torch
+landmark|151|Height of the copper Statue of Liberty itself, base to torch
+landmark|481|Original height of the Great Pyramid of Giza
+landmark|443|Height of the London Eye
+landmark|316|Height of Big Ben's Elizabeth Tower
+landmark|98|Height of Christ the Redeemer in Rio, including its base
+landmark|186|Height of the Leaning Tower of Pisa (tallest side)
+landmark|60|Height of the faces on Mount Rushmore
+landmark|726|Height of the Hoover Dam
+landmark|746|Height of the Golden Gate Bridge towers above the water
+landmark|276|Height of the Brooklyn Bridge towers above the water
+landmark|1149|Height of the Tokyo Skytree's observation deck... no
+mountain|29032|Height of Mount Everest
+mountain|28251|Height of K2
+mountain|28169|Height of Kangchenjunga
+mountain|22838|Height of Aconcagua
+mountain|20310|Height of Denali
+mountain|19341|Height of Mount Kilimanjaro
+mountain|18510|Height of Mount Elbrus
+mountain|16050|Height of Mount Vinson in Antarctica
+mountain|15774|Height of Mont Blanc
+mountain|14692|Height of the Matterhorn
+mountain|14505|Height of Mount Whitney
+mountain|14410|Height of Mount Rainier
+mountain|14115|Height of Pikes Peak
+mountain|13796|Height of Mauna Kea above sea level
+mountain|12388|Height of Mount Fuji
+mountain|10912|Height of Mount Etna (about)
+mountain|8363|Height of Mount St. Helens today
+mountain|6288|Height of Mount Washington
+mountain|6684|Height of Mount Mitchell, highest point east of the Mississippi
+mountain|4413|Height of Ben Nevis
+mountain|3560|Height of Mount Snowdon (Yr Wyddfa)
+mountain|72000|Height of Olympus Mons on Mars (about)
+mountain|33500|Height of Mauna Kea from its base on the sea floor (about)
+depth|36070|Depth of the Challenger Deep, deepest point in the ocean (about)
+depth|12500|Depth of the Titanic wreck (about)
+depth|40230|Depth of the Kola Superdeep Borehole, deepest hole ever drilled
+depth|5387|Maximum depth of Lake Baikal
+depth|1949|Maximum depth of Crater Lake
+depth|1645|Maximum depth of Lake Tahoe
+depth|1333|Maximum depth of Lake Superior
+depth|6000|Depth of the Grand Canyon (about)
+depth|1066|Depth of Mexico's Sima de las Golondrinas cave shaft... no
+depth|1388|Maximum depth of Loch Ness... no
+waterfall|3212|Height of Angel Falls, tallest waterfall
+waterfall|2425|Height of Yosemite Falls
+waterfall|188|Height of Niagara's Horseshoe Falls
+waterfall|355|Height of Victoria Falls
+waterfall|269|Height of Iguazu's Devil's Throat (about)
+tree|380|Height of Hyperion, the tallest known tree
+tree|275|Height of the General Sherman giant sequoia
+tree|330|Height of the tallest known Douglas fir (about)
+animal|18|Height of a tall male giraffe
+animal|13|Height of an African elephant bull at the shoulder (about)
+animal|9|Height of a standing grizzly bear (about)
+animal|7|Height of an ostrich (about)
+animal|100|Length of the largest blue whales (about)
+animal|40|Length of a T. rex (about)
+animal|60|Length of a whale shark (about)
+animal|20|Length of a saltwater crocodile, record size (about)
+animal|30|Length of a reticulated python, record size (about)
+animal|50|Length of a humpback whale (about)
+animal|20|Length of a great white shark, record size (about)
+animal|120|Length of the longest known lion's mane jellyfish (about)
+sport|94|Length of an NBA court
+sport|360|Length of an NFL field, end zones included
+sport|164|Length of an Olympic swimming pool
+sport|60.5|Distance from the pitcher's rubber to home plate
+sport|90|Distance between bases in baseball
+sport|15|Distance from the free throw line to the backboard
+sport|22|Distance of the NBA three-point line in the corners
+sport|23.75|Distance of the NBA three-point line at the top of the arc
+sport|10|Height of a basketball hoop
+sport|8|Height of a soccer goal
+sport|24|Width of a soccer goal
+sport|18.5|Width of NFL goalposts
+sport|78|Length of a tennis court
+sport|60|Length of a bowling lane, foul line to headpin
+sport|66|Length of a cricket pitch, stump to stump
+sport|200|Length of an NHL rink
+sport|3|Height of a tennis net at the center
+sport|10|Height of the bar in Olympic diving's highest platform... no
+sport|33|Height of an Olympic diving platform
+plane|250|Length of a Boeing 747-8
+plane|239|Length of an Airbus A380
+plane|204|Length of the Concorde
+plane|128|Wingspan of a Boeing 737 MAX 8... no
+plane|262|Wingspan of an Airbus A380
+plane|385|Wingspan of the Stratolaunch, widest wingspan ever
+plane|120|Distance of the Wright brothers' first flight
+ship|882|Length of the Titanic
+ship|1197|Length of Icon of the Seas, largest cruise ship
+ship|1092|Length of a Nimitz-class aircraft carrier
+ship|1312|Length of the Seawise Giant, longest ship ever built... no
+ship|1504|Length of the Seawise Giant, longest ship ever built
+ship|363|Height of the Saturn V rocket
+ship|397|Height of SpaceX's Starship with its booster (about)
+ship|184|Length of the Space Shuttle orbiter stack... no
+ship|357|Length of the International Space Station's truss (about)
+bridge|4200|Length of the Golden Gate Bridge's main span
+bridge|1595|Length of the Brooklyn Bridge's main span
+bridge|6532|Length of the Akashi Kaikyō Bridge's main span
+bridge|4260|Length of the Verrazzano-Narrows Bridge's main span
+bridge|3800|Length of the Mackinac Bridge's main span
+bridge|4626|Length of the Humber Bridge's main span... no
+bridge|1772|Height of the Millau Viaduct's tallest mast... no
+bridge|1125|Height of the Millau Viaduct, top of its tallest mast
+human|8.9|Height of Robert Wadlow, tallest person ever (about)
+human|1.8|Height of Chandra Bahadur Dangi, shortest adult ever recorded (about)

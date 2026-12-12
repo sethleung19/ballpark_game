@@ -1,0 +1,221 @@
+#pct
+body|60|Percent of the adult human body that is water (about)
+body|73|Percent of the human brain that is water (about)
+body|79|Percent of muscle that is water (about)
+body|31|Percent of bone that is water (about)
+body|2|Percent of body weight the brain makes up (about)
+body|20|Percent of the body's energy the brain uses (about)
+body|10|Percent of people who are left-handed (about)
+body|8|Percent of men with red-green color blindness (about)
+body|0.5|Percent of women with red-green color blindness (about)
+body|2|Percent of people with naturally red hair (about)
+body|2|Percent of people with green eyes (about)
+body|45|Percent of Americans with type O blood (about)
+body|7|Percent of Americans with O-negative blood (about)
+body|1|Percent of people who are identical twins... no
+body|65|Percent of the human body's mass that is oxygen (about)
+body|18|Percent of the human body's mass that is carbon (about)
+body|99.9|Percent of DNA any two humans share (about)
+body|98.8|Percent of DNA humans share with chimpanzees (about)
+body|60|Percent of DNA humans share with bananas... no
+earth|71|Percent of Earth's surface covered by water
+earth|97|Percent of Earth's water that is salty ocean water (about)
+earth|69|Percent of Earth's fresh water locked in ice and glaciers (about)
+earth|78|Percent of Earth's air that is nitrogen
+earth|21|Percent of Earth's air that is oxygen
+earth|0.93|Percent of Earth's air that is argon
+earth|31|Percent of Earth's land covered by forest (about)
+earth|33|Percent of Earth's land that is desert (about)
+earth|20|Percent of the world's oxygen often credited to the Amazon (about)
+earth|50|Percent of Earth's oxygen made by ocean plankton (about)
+earth|80|Percent of the ocean that is unmapped... no
+earth|99.86|Percent of the solar system's mass in the Sun
+earth|29|Percent of Earth's surface that is land
+earth|30|Percent of Earth's land area in Asia (about)
+earth|20|Percent of Earth's land area in Africa (about)
+earth|9|Percent of Earth's land area in Antarctica (about)
+earth|68|Percent of the universe that is dark energy (about)
+earth|27|Percent of the universe that is dark matter (about)
+earth|5|Percent of the universe that is ordinary matter (about)
+earth|90|Percent of an iceberg that sits underwater (about)
+earth|74|Percent of the Sun's mass that is hydrogen (about)
+earth|24|Percent of the Sun's mass that is helium (about)
+food|96|Percent of a cucumber that is water (about)
+food|92|Percent of a watermelon that is water (about)
+food|87|Percent of cow's milk that is water (about)
+food|75|Percent of a banana that is water (about)
+food|80|Percent of honey that is sugar (about)
+food|5|Percent alcohol in a typical beer (about)
+food|12|Percent alcohol in a typical wine (about)
+food|40|Percent alcohol in standard vodka
+food|70|Percent cocoa in a typical dark chocolate bar
+food|4|Percent of Coca-Cola... no
+food|25|Percent of the world's cheese... no
+money|1.45|Percent of each US card purchase... no
+money|6|Percent fee... no
+money|0.75|Percent copper... no
+money|97.5|Percent zinc in a US penny
+money|75|Percent cotton in US paper money
+money|25|Percent linen in US paper money
+money|91.67|Percent gold in 22-karat gold
+money|75|Percent gold in 18-karat gold
+money|58.3|Percent gold in 14-karat gold
+money|92.5|Percent silver in sterling silver
+sport|40|Percent of a basketball shot... no
+sport|91|Stephen Curry's career free-throw percentage (about)
+sport|52.7|Shaquille O'Neal's career free-throw percentage (about)
+sport|40.6|Ted Williams' batting average in 1941, as a percent
+sport|36.7|Ty Cobb's career batting average, as a percent
+sport|50|Percent of NBA free throws... no
+#F
+temp|212|Boiling point of water at sea level
+temp|32|Freezing point of water
+temp|98.6|Normal human body temperature, traditional figure
+temp|-459.67|Temperature of absolute zero
+temp|-109.3|Temperature at which dry ice turns to gas
+temp|-40|Temperature where Fahrenheit and Celsius are equal
+temp|134|Hottest air temperature ever recorded (Death Valley, 1913)
+temp|-128.6|Coldest air temperature ever recorded (Vostok, 1983)
+temp|-80|Coldest temperature ever recorded in the US (Alaska, 1971)
+temp|1221|Melting point of aluminum
+temp|1948|Melting point of gold
+temp|2800|Melting point of iron
+temp|1984|Melting point of copper
+temp|1763|Melting point of silver
+temp|621|Melting point of lead
+temp|-38|Melting point of mercury
+temp|6192|Melting point of tungsten
+temp|451|Temperature at which paper catches fire, per Fahrenheit 451
+temp|350|Most common oven temperature for baking cookies
+temp|165|Safe internal temperature for cooked chicken
+temp|145|Safe internal temperature for whole cuts of pork
+temp|160|Safe internal temperature for ground beef
+temp|40|Highest safe temperature for a refrigerator
+temp|0|Recommended temperature for a freezer
+temp|104|Typical maximum temperature for a hot tub
+temp|180|Temperature of a typical traditional Finnish sauna (about)
+temp|900|Temperature of a wood-fired pizza oven (about)
+temp|10000|Temperature of the Sun's surface (about)
+temp|867|Average surface temperature of Venus (about)
+temp|-81|Average temperature on Mars (about)
+temp|59|Earth's average surface temperature (about)
+temp|-387|Surface temperature of Pluto (about)
+temp|2000|Temperature of lava when it erupts (about)
+temp|-297|Temperature at which oxygen turns liquid (about)
+temp|-321|Temperature at which nitrogen turns liquid (about)
+temp|-452|Temperature at which helium turns liquid (about)
+temp|173|Boiling point of alcohol (ethanol)
+temp|39|Temperature at which water is densest (about)
+temp|-1|Temperature at which seawater freezes... no
+temp|28.4|Temperature at which seawater freezes (about)
+temp|-37|Average January temperature in Yakutsk, Russia (about)
+temp|-89|Coldest temperature ever recorded in Antarctica... no
+#mph
+speed|70|Top speed of a cheetah (about)
+speed|240|Dive speed of a peregrine falcon (about)
+speed|55|Top speed of a pronghorn (about)
+speed|45|Top speed of a racehorse (about)
+speed|43|Top speed of a greyhound (about)
+speed|35|Top speed of a grizzly bear (about)
+speed|25|Top speed of an African elephant (about)
+speed|27.8|Usain Bolt's top speed during his 100 m world record
+speed|15|Top speed of a house cat... no
+speed|30|Top speed of a house cat (about)
+speed|20|Top speed of a hippo on land (about)
+speed|35|Top swimming speed of a great white shark (about)
+speed|5|Top speed of Michael Phelps swimming (about)
+speed|0.17|Top speed of a garden snail... no
+speed|0.03|Top speed of a garden snail (about)
+speed|0.15|Top speed of a three-toed sloth... no
+speed|105.8|Fastest recorded MLB pitch (Aroldis Chapman)
+speed|163.7|Fastest recorded tennis serve (Sam Groth, unofficial)
+speed|211|Speed of the fastest golf ball drive... no
+speed|80|Speed of a professional soccer shot, hard (about)
+speed|183|Fastest recorded badminton smash in a match... no
+speed|351|Fastest badminton smash ever recorded (2023, about)
+speed|111|Lowest wind speed of a Category 3 hurricane
+speed|157|Lowest wind speed of a Category 5 hurricane
+speed|74|Lowest wind speed of a Category 1 hurricane
+speed|39|Lowest wind speed of a tropical storm
+speed|253|Fastest wind gust ever measured outside a tornado (Barrow Island, 1996)
+speed|302|Fastest wind speed ever measured in a tornado (Bridge Creek, 1999, about)
+speed|767|Speed of sound at sea level (about)
+speed|1354|Top cruising speed of the Concorde (about)
+speed|575|Typical cruising speed of a Boeing 747 (about)
+speed|763|Land speed record, ThrustSSC (1997)
+speed|4520|Fastest crewed aircraft flight, X-15 (1967)
+speed|2193|Fastest jet aircraft, SR-71 Blackbird (1976)
+speed|24790|Speed of Apollo 10 on return, fastest humans ever (about)
+speed|17500|Speed of the International Space Station (about)
+speed|67000|Speed of Earth orbiting the Sun (about)
+speed|1000|Speed of Earth's spin at the equator (about)
+speed|375|Top speed of a Shanghai maglev train in service... no
+speed|375|Record speed of a TGV train in testing... no
+speed|357|Speed record for a wheeled train, TGV (2007)
+speed|199|Top speed of Japan's fastest bullet trains in service (about)
+speed|304|Top speed of a Bugatti Chiron Super Sport 300+
+speed|225|Top speed of an F1 car at Monza (about)
+speed|233|Average lap speed of Indy 500 pole qualifiers in recent years (about)
+speed|65|Average US interstate speed limit... no
+speed|85|Highest posted speed limit in the US (Texas toll road)
+speed|3.1|Average human walking speed (about)
+speed|12.4|Average pace of the 2023 marathon world record (Kiptum)... no
+#lb
+animal|330000|Weight of a blue whale (about)
+animal|13000|Weight of an African elephant bull (about)
+animal|18000|Weight of a T. rex (about)
+animal|4400|Weight of a white rhino... no
+animal|5000|Weight of a white rhino (about)
+animal|3300|Weight of a hippo, average (about)
+animal|2600|Weight of a giraffe (about)
+animal|1500|Weight of a polar bear, large male (about)
+animal|2200|Weight of a great white shark, large (about)
+animal|1800|Weight of a moose, large male (about)
+animal|1000|Weight of a horse (about)
+animal|420|Weight of a male lion (about)
+animal|500|Weight of a Siberian tiger, large male (about)
+animal|350|Weight of an ostrich (about)
+animal|88|Weight of an emperor penguin (about)
+animal|20|Weight of a bald eagle... no
+animal|10|Weight of a bald eagle (about)
+animal|1.5|Weight of a human brain... no
+animal|3|Weight of a human brain (about)
+animal|8|Weight of a human skin, total (about)
+animal|3.3|Weight of a human liver (about)
+animal|0.6|Weight of a human heart (about)
+animal|7.5|Weight of a newborn baby, average (about)
+animal|900|Weight of the heaviest person ever recorded... no
+animal|1400|Weight of the heaviest person ever recorded, Jon Brower Minnoch (about)
+animal|440|Weight of a sumo yokozuna, heavy (about)... no
+things|1000000|Weight of the Statue of Liberty... no
+things|450000|Weight of the Statue of Liberty (about)
+things|875000|Maximum takeoff weight of a Boeing 747-400
+things|6200000|Weight of the Saturn V at launch (about)
+things|4300|Weight of an average new US vehicle (about)
+things|28|Weight of a bowling ball... no
+things|16|Weight of the heaviest legal bowling ball
+things|0.32|Weight of a baseball... no
+things|45|Weight of an Olympic barbell
+things|16|Weight of the men's Olympic shot put
+things|8.8|Weight of the women's Olympic shot put
+things|1047|Heaviest weight ever lifted in a deadlift... no
+things|1113|Heaviest deadlift ever, Hafthor Bjornsson (2025)
+things|1032|Heaviest raw squat... no
+things|1.2|Weight of an NFL football... no
+things|34.5|Weight of the Stanley Cup
+things|27|Weight of the Lombardi Trophy... no
+things|2749|Weight of the world's largest pumpkin (2023)
+things|11|Weight of a gallon of... no
+things|8.3|Weight of a gallon of water
+things|7.6|Weight of a gallon of gasoline... no
+things|6|Weight of a gallon of gasoline (about)
+things|38.4|Cheese eaten per person per year in the US
+things|26.2|Cheese eaten per person per year in the UK
+things|30.2|Cheese eaten per person per year in Canada
+things|57|Pounds of sugar... no
+things|60|Pounds of added sugar the average American eats a year (about)
+things|222|Pounds of meat the average American eats a year (about)
+things|22|Pounds of chocolate the average Swiss person eats a year (about)
+things|130|Pounds of potatoes... no
+things|23|Pounds of pizza the average American eats a year (about)
+things|4.9|Pounds of trash the average American makes a day (about)

@@ -1,0 +1,215 @@
+#y
+ancient|-2560|Year the Great Pyramid of Giza was finished (about)
+ancient|-776|Year of the first recorded ancient Olympic Games
+ancient|-753|Year Rome was founded, according to legend
+ancient|-490|Year of the Battle of Marathon
+ancient|-399|Year Socrates was executed
+ancient|-323|Year Alexander the Great died
+ancient|-221|Year Qin Shi Huang unified China
+ancient|-44|Year Julius Caesar was assassinated
+ancient|-31|Year of the Battle of Actium
+ancient|79|Year Vesuvius buried Pompeii
+ancient|80|Year the Colosseum opened
+ancient|122|Year construction began on Hadrian's Wall
+ancient|476|Year the Western Roman Empire fell
+ancient|537|Year the Hagia Sophia was completed
+ancient|622|Year of Muhammad's migration to Medina (the Hijra)
+medieval|793|Year of the Viking raid on Lindisfarne
+medieval|800|Year Charlemagne was crowned emperor
+medieval|1066|Year of the Battle of Hastings
+medieval|1088|Year the University of Bologna was founded (traditional date)
+medieval|1095|Year the First Crusade was called
+medieval|1206|Year Genghis Khan became ruler of the Mongols
+medieval|1215|Year Magna Carta was sealed
+medieval|1271|Year Marco Polo set out for China
+medieval|1347|Year the Black Death reached Europe
+medieval|1415|Year of the Battle of Agincourt
+medieval|1431|Year Joan of Arc was executed
+medieval|1453|Year Constantinople fell to the Ottomans
+renaissance|1455|Year the Gutenberg Bible was printed (about)
+renaissance|1492|Year Columbus reached the Americas
+renaissance|1498|Year Vasco da Gama reached India by sea
+renaissance|1503|Year Leonardo began painting the Mona Lisa (about)
+renaissance|1512|Year Michelangelo finished the Sistine Chapel ceiling
+renaissance|1517|Year Luther posted the 95 Theses
+renaissance|1522|Year Magellan's expedition completed the first trip around the world
+renaissance|1543|Year Copernicus published his Sun-centered model
+renaissance|1564|Year Shakespeare was born
+renaissance|1588|Year the Spanish Armada was defeated
+early-modern|1603|Year Queen Elizabeth I died
+early-modern|1607|Year Jamestown was founded
+early-modern|1609|Year Galileo first turned a telescope to the sky
+early-modern|1616|Year Shakespeare died
+early-modern|1620|Year the Mayflower landed at Plymouth
+early-modern|1636|Year Harvard was founded
+early-modern|1653|Year the Taj Mahal was completed (about)
+early-modern|1666|Year of the Great Fire of London
+early-modern|1687|Year Newton published the Principia
+early-modern|1692|Year of the Salem witch trials
+early-modern|1707|Year England and Scotland united as Great Britain
+early-modern|1752|Year Benjamin Franklin flew his kite in a storm
+early-modern|1756|Year Mozart was born
+early-modern|1769|Year James Watt patented his improved steam engine
+early-modern|1770|Year Beethoven was born
+revolution|1773|Year of the Boston Tea Party
+revolution|1776|Year of the US Declaration of Independence
+revolution|1787|Year the US Constitution was signed
+revolution|1789|Year of the storming of the Bastille
+revolution|1789|Year George Washington became the first US president
+revolution|1793|Year Marie Antoinette was executed
+revolution|1796|Year Edward Jenner tested the first vaccine
+revolution|1803|Year of the Louisiana Purchase
+revolution|1804|Year Napoleon crowned himself emperor
+revolution|1805|Year of the Battle of Trafalgar
+revolution|1815|Year of the Battle of Waterloo
+19th|1825|Year the first public steam railway opened in England
+19th|1830|Year the Indian Removal Act was signed
+19th|1837|Year Queen Victoria took the throne
+19th|1844|Year Samuel Morse sent the first long-distance telegraph message
+19th|1848|Year the California Gold Rush began
+19th|1859|Year Darwin published On the Origin of Species
+19th|1861|Year the American Civil War began
+19th|1863|Year Lincoln gave the Gettysburg Address
+19th|1865|Year Abraham Lincoln was assassinated
+19th|1867|Year the US bought Alaska from Russia
+19th|1869|Year the Suez Canal opened
+19th|1869|Year the first US transcontinental railroad was completed
+19th|1876|Year Alexander Graham Bell patented the telephone
+19th|1879|Year Edison demonstrated his light bulb
+19th|1883|Year Krakatoa erupted
+19th|1886|Year the Statue of Liberty was dedicated
+19th|1886|Year Coca-Cola was invented
+19th|1889|Year the Eiffel Tower opened
+19th|1896|Year of the first modern Olympic Games
+19th|1898|Year of the Spanish-American War
+20th-early|1903|Year of the Wright brothers' first powered flight
+20th-early|1905|Year Einstein published special relativity
+20th-early|1906|Year of the great San Francisco earthquake
+20th-early|1908|Year the Ford Model T went on sale
+20th-early|1911|Year Roald Amundsen reached the South Pole
+20th-early|1912|Year the Titanic sank
+20th-early|1914|Year World War I began
+20th-early|1914|Year the Panama Canal opened
+20th-early|1917|Year of the Russian Revolution
+20th-early|1918|Year World War I ended
+20th-early|1920|Year US women won the right to vote
+20th-early|1922|Year King Tut's tomb was discovered
+20th-early|1927|Year Lindbergh flew solo across the Atlantic
+20th-early|1928|Year Fleming discovered penicillin
+20th-early|1928|Year Mickey Mouse debuted in Steamboat Willie
+20th-early|1929|Year of the Wall Street Crash
+20th-early|1931|Year the Empire State Building opened
+20th-early|1933|Year Prohibition ended in the US
+20th-early|1936|Year the Hoover Dam was completed
+20th-early|1937|Year the Golden Gate Bridge opened
+20th-early|1937|Year the Hindenburg disaster happened
+20th-early|1939|Year World War II began
+20th-early|1941|Year of the attack on Pearl Harbor
+20th-early|1944|Year of D-Day
+20th-early|1945|Year World War II ended
+20th-mid|1945|Year the United Nations was founded
+20th-mid|1947|Year India became independent
+20th-mid|1947|Year Chuck Yeager broke the sound barrier
+20th-mid|1948|Year the NHS was founded in the UK
+20th-mid|1949|Year NATO was founded
+20th-mid|1950|Year the Korean War began
+20th-mid|1953|Year Hillary and Tenzing first climbed Everest
+20th-mid|1953|Year the structure of DNA was published
+20th-mid|1954|Year Roger Bannister ran the first sub-4-minute mile
+20th-mid|1955|Year Disneyland opened
+20th-mid|1955|Year Rosa Parks refused to give up her bus seat
+20th-mid|1957|Year Sputnik 1 launched
+20th-mid|1958|Year NASA was founded
+20th-mid|1959|Year Alaska and Hawaii became US states
+20th-mid|1961|Year Yuri Gagarin became the first person in space
+20th-mid|1961|Year the Berlin Wall went up
+20th-mid|1962|Year of the Cuban Missile Crisis
+20th-mid|1963|Year Martin Luther King Jr. gave his "I Have a Dream" speech
+20th-mid|1963|Year JFK was assassinated
+20th-mid|1964|Year the Beatles first appeared on The Ed Sullivan Show
+20th-mid|1966|Year England won the FIFA World Cup
+20th-mid|1967|Year the first Super Bowl was played
+20th-mid|1969|Year Apollo 11 landed on the Moon
+20th-mid|1969|Year of the Woodstock festival
+20th-late|1971|Year Walt Disney World opened
+20th-late|1971|Year the first email was sent
+20th-late|1972|Year of the Watergate break-in
+20th-late|1973|Year the Sydney Opera House opened
+20th-late|1975|Year the Vietnam War ended
+20th-late|1975|Year Microsoft was founded
+20th-late|1976|Year Apple was founded
+20th-late|1977|Year the first Star Wars movie came out
+20th-late|1977|Year Elvis Presley died
+20th-late|1978|Year the first test-tube baby was born
+20th-late|1979|Year the Sony Walkman went on sale
+20th-late|1980|Year Mount St. Helens erupted
+20th-late|1981|Year MTV launched
+20th-late|1982|Year Michael Jackson's Thriller came out
+20th-late|1983|Year the internet switched to TCP/IP
+20th-late|1984|Year the first Apple Macintosh went on sale
+20th-late|1985|Year the first Nintendo Entertainment System came out in the US
+20th-late|1986|Year of the Chernobyl disaster
+20th-late|1986|Year the Space Shuttle Challenger broke apart
+20th-late|1989|Year the Berlin Wall fell
+20th-late|1989|Year Tim Berners-Lee proposed the World Wide Web
+20th-late|1990|Year the Hubble Space Telescope launched
+20th-late|1990|Year Nelson Mandela was released from prison
+20th-late|1991|Year the Soviet Union dissolved
+20th-late|1994|Year the Channel Tunnel opened
+20th-late|1994|Year Amazon was founded
+20th-late|1995|Year Toy Story came out
+20th-late|1996|Year Dolly the sheep was born
+20th-late|1997|Year the first Harry Potter book was published
+20th-late|1997|Year Deep Blue beat Garry Kasparov at chess
+20th-late|1998|Year Google was founded
+20th-late|1998|Year construction of the International Space Station began
+21st|2001|Year Wikipedia launched
+21st|2001|Year the first iPod went on sale
+21st|2003|Year the Human Genome Project was completed
+21st|2003|Year the Concorde made its last flight
+21st|2004|Year Facebook launched
+21st|2005|Year YouTube launched
+21st|2006|Year Twitter launched
+21st|2006|Year Pluto was reclassified as a dwarf planet
+21st|2007|Year the first iPhone went on sale
+21st|2008|Year Bitcoin's white paper was published
+21st|2009|Year Usain Bolt set the 100 m world record
+21st|2010|Year Instagram launched
+21st|2010|Year the Burj Khalifa opened
+21st|2012|Year the Curiosity rover landed on Mars
+21st|2014|Year Rosetta's lander touched down on a comet
+21st|2015|Year New Horizons flew past Pluto
+21st|2016|Year gravitational waves were first announced
+21st|2016|Year TikTok (Douyin) launched in China
+21st|2019|Year the first image of a black hole was released
+21st|2020|Year the COVID-19 pandemic was declared
+21st|2021|Year the James Webb Space Telescope launched
+21st|2022|Year ChatGPT was released
+21st|2023|Year India landed near the Moon's south pole
+pop|1929|Year the first Academy Awards were held
+pop|1937|Year Snow White and the Seven Dwarfs came out
+pop|1939|Year The Wizard of Oz came out
+pop|1955|Year the first McDonald's franchise opened under Ray Kroc
+pop|1959|Year the first Barbie doll went on sale
+pop|1962|Year the first James Bond film came out
+pop|1966|Year Star Trek first aired
+pop|1972|Year Pong was released
+pop|1980|Year Pac-Man was released
+pop|1985|Year Super Mario Bros. came out
+pop|1989|Year The Simpsons premiered as a series
+pop|1993|Year Jurassic Park came out
+pop|1994|Year Friends premiered
+pop|1996|Year Pokémon Red and Green came out in Japan
+pop|1997|Year Titanic came out in theaters
+pop|2001|Year The Fellowship of the Ring came out
+pop|2008|Year Iron Man started the Marvel Cinematic Universe
+pop|2009|Year Minecraft was first released
+pop|2013|Year Frozen came out
+pop|1891|Year basketball was invented
+pop|1903|Year of the first World Series
+pop|1903|Year of the first Tour de France
+pop|1930|Year of the first FIFA World Cup
+pop|1877|Year of the first Wimbledon Championships
+pop|1875|Year of the first Kentucky Derby
+pop|1911|Year of the first Indianapolis 500
+pop|1924|Year of the first Winter Olympics
