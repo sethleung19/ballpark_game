@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Number Line</title>
+<title>Ballpark</title>
 <meta name="claude:search" content="An estimation game in five rounds. Each round places two real facts on a yellow tape measure whose numbers have worn off, leaving only tick marks, and the player drags a red pencil mark to where a third fact belongs, scoring 1 to 100 for closeness. Facts come from a bank of about 1,300 and are shuffled on every load, like a trivia or higher-lower guessing game.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -118,7 +118,7 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 <body>
 <div class="wrap">
   <header>
-    <h1>Number Line</h1>
+    <h1>Ballpark</h1>
     <div class="tally">Score so far<b id="run">0</b></div>
   </header>
   <div id="play">
@@ -270,7 +270,7 @@ function finish(){$("play").style.display="none";document.querySelector(".tally"
   tickDaily();
   $("rows").innerHTML=set.map((r,k)=>`<div class="row" style="--d:${(.35+k*.18).toFixed(2)}s"><div>${esc(r.c.t)}<div class="src">Answer ${esc(fmtF(r,r.c))}, you said about ${esc(gfmt(r,guesses[k]))}</div></div><div class="s">${scores[k]}</div><div class="meter"><i style="width:${scores[k]}%"></i></div></div>`).join("")}
 $("share").addEventListener("click",async()=>{const t=scores.reduce((a,b)=>a+b,0);
-  const txt=`Number Line${DAILY?" "+today:""}: ${t}/500\n`+scores.map(s=>blocks(s)+" "+s).join("\n");
+  const txt=`Ballpark${DAILY?" "+today:""}: ${t}/500\n`+scores.map(s=>blocks(s)+" "+s).join("\n");
   try{await navigator.clipboard.writeText(txt);$("cp").textContent="Copied"}catch(e){$("cp").textContent="Copy is blocked here"}});
 function untilMidnight(){const p=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hourCycle:"h23",hour:"numeric",minute:"numeric"}).formatToParts(new Date()).map(x=>[x.type,x.value]));
   const m=1440-(+p.hour*60+ +p.minute);return `${Math.floor(m/60)}h ${m%60}m`}
