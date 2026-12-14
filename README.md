@@ -1,4 +1,4 @@
-# Number Line
+# Ballpark
 
 A daily guessing game: place a fact on a number line between two others. Everyone gets the same five rounds each day, and a new set starts at midnight Eastern.
 
