@@ -2,7 +2,7 @@
 
 A daily guessing game: place a fact on a number line between two others. Everyone gets the same five rounds each day, and a new set starts at midnight Eastern.
 
-**Play:** https://dailyguesstimatle.dev/ (served by GitHub Pages from `index.html` on `main`)
+**Play:** https://sethleung19.github.io/ballpark_game/ (served by GitHub Pages from `index.html` on `main`)
 
 ## How the builds fit together
 
