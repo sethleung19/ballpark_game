@@ -18,8 +18,12 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
 .wrap{max-width:1000px;margin:0 auto;padding:clamp(16px,3vw,36px) max(4vw,14px) 40px}
-header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
 h1{margin:0;font:900 clamp(52px,10vw,104px)/.82 "Big Shoulders Display",sans-serif;letter-spacing:-.01em}
+.sub{margin:18px 0 0;font:700 clamp(19px,2.6vw,24px)/1.15 "Big Shoulders Display",sans-serif}
+.side{display:flex;flex-direction:column;align-items:flex-end;gap:14px}
+.date{margin:0;font-size:15px;color:var(--mute);text-align:right}.date .s{display:none}
+@media(max-width:560px){.date .l{display:none}.date .s{display:inline}}
 .tally{text-align:right;font-size:14px;color:var(--mute);line-height:1.2}
 .tally b{display:block;color:var(--ink);font:900 44px/1 "Big Shoulders Display",sans-serif}
 .track{display:flex;gap:6px;margin:22px 0 18px;align-items:center}
@@ -28,7 +32,7 @@ h1{margin:0;font:900 clamp(52px,10vw,104px)/.82 "Big Shoulders Display",sans-ser
 .step.done{color:var(--ink);border-color:var(--tape)}
 .step i{display:none}
 .qcard{padding:0 0 14px}.qsrc{margin:6px 0 0;font-size:13px;line-height:1.4;color:var(--mute)}
-.kind{font-size:14px;color:var(--mute);display:flex;gap:14px;flex-wrap:wrap}
+.kind{font-size:19px;color:var(--mute);display:flex;gap:14px;flex-wrap:wrap}
 .kind .rel{color:var(--ink);font-weight:600}
 h2{font:700 clamp(28px,4.6vw,44px)/1.02 "Big Shoulders Display",sans-serif;margin:6px 0 0;text-wrap:balance;max-width:24ch}
 .board{position:relative;height:390px;background:var(--bench);border-radius:6px;touch-action:none;user-select:none;-webkit-user-select:none;cursor:crosshair;outline:none;overflow:hidden;
@@ -118,8 +122,8 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 <body>
 <div class="wrap">
   <header>
-    <h1>Ballpark</h1>
-    <div class="tally">Score so far<b id="run">0</b></div>
+    <div><h1>Ballpark</h1><p class="sub">Can you stay in the right ballpark?</p></div>
+    <div class="side"><p class="date" id="date"></p><div class="tally">Score<b id="run">0</b></div></div>
   </header>
   <div id="play">
     <div class="track" id="track"></div>
@@ -277,7 +281,9 @@ function untilMidnight(){const p=Object.fromEntries(new Intl.DateTimeFormat("en-
 function tickDaily(){if(!DAILY||$("end").style.display!=="block")return;const ns=$("nextset"),fresh=dayKey()!==today;
   $("again").hidden=!fresh;$("again").textContent="Play today's set";ns.hidden=fresh;ns.textContent=`New set in ${untilMidnight()}, at midnight Eastern`}
 if(DAILY)setInterval(tickDaily,30000);
-function start(){if(DAILY){today=dayKey();rnd=seeded("numberline:"+today)}document.querySelector(".tally").style.visibility="";set=pick();i=0;scores=[];guesses=[];$("end").style.display="none";$("play").style.display="";$("cp").textContent="";show()}
+function showDate(){const d=new Date(),o={timeZone:"America/New_York"};const f=x=>d.toLocaleDateString("en-US",{...o,...x});$("date").innerHTML=`<span class="l">${f({weekday:"long",month:"long",day:"numeric",year:"numeric"})}</span><span class="s">${f({weekday:"short",month:"short",day:"numeric"})}</span>`;
+  document.title="Ballpark · "+d.toLocaleDateString("en-US",{...o,month:"short",day:"numeric",year:"numeric"})}
+function start(){showDate();if(DAILY){today=dayKey();rnd=seeded("numberline:"+today)}document.querySelector(".tally").style.visibility="";set=pick();i=0;scores=[];guesses=[];$("end").style.display="none";$("play").style.display="";$("cp").textContent="";show()}
 $("again").addEventListener("click",start);
 $("note").textContent=(DAILY?`A new set of five rounds every day at midnight Eastern, picked from a bank of ${BANK.length.toLocaleString("en-US")} facts.`:`Test build: five rounds are drawn at random from a bank of ${BANK.length.toLocaleString("en-US")} facts on every load.`)+` Each fact can be the question, with two other facts in the same unit and a similar scale as the markers. Every value was checked against a source. Where sources disagree, the one used is named under the question. A few, like lake and island areas, are rounded.`;
 start();
