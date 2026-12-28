@@ -122,6 +122,8 @@ dialog.how ol{margin:0 0 12px;padding-left:20px}dialog.how li{margin:0 0 6px}
 .note{font-size:13px;color:var(--mute);margin:0 0 16px}
 dialog.how .bar{margin:0}
 @media(max-width:600px){.rail{left:24px;right:58px}.case{right:-84px;width:80px;height:100px;top:-50px}.card{font-size:13px;max-width:48vw;padding:7px 10px 8px}.card b{font-size:19px;white-space:nowrap}.pin .card b,.ans .card b{font-size:18px}.kind{font-size:17px}.wrap{padding-top:10px}.track{margin:8px 0 6px}.qcard{padding-bottom:8px}h2{font-size:23px}#actions,.result{margin-top:10px}.howbtn .hl{display:none}.howbtn .hs{display:inline}.howbtn{font-size:17px;font-weight:700;width:34px;height:34px;padding:0}.result{gap:2px 12px;padding:8px 8px 8px 12px}.result button{padding:0 14px}.verdict{font-size:21px}.end .bar button{padding:0 16px}}
+/* Computer screens: give the end screen more air, scaled to the window height. */
+@media(min-width:601px){.endhead{padding:clamp(4px,calc(2.4vh - 12px),22px) 0 clamp(8px,1.4vh,16px)}.rows{margin:clamp(2px,.8vh,10px) 0 clamp(4px,1vh,16px)}.row{padding:clamp(7px,calc(3.5vh - 15px),18px) 0;font-size:16px}.row .src{margin-top:3px}.meter{height:9px;margin-top:4px}.end .bar{margin-top:clamp(8px,1.6vh,22px)}}
 @media(max-height:760px){h1{font-size:clamp(42px,6vw,60px)}.sub{margin-top:8px}.track{margin:8px 0 6px}h2{font-size:clamp(22px,3vw,30px)}.card{padding:7px 12px 8px;font-size:13px}.kind{font-size:17px}.tally b{font-size:32px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @keyframes fadein{from{opacity:0}}
